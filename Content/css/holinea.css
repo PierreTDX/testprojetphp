@@ -1,0 +1,92 @@
+body {
+    background-color: #f7f4ed;  /* couleur de fond de ta capture */
+    margin: 0;
+    font-family: Inter, system-ui, Segoe UI, Roboto, Arial, sans-serif;
+  }
+  /* NAVIGATION BAR */
+.nav-bar nav {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  
+.nav-bar nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background .2s ease, color .2s ease;
+  }
+  
+  /* HEADER NAVIGATION */
+header {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .nav-bar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .nav-bar .logo img {
+    display: block;
+    height: 48px;
+  }
+  
+  .nav-bar nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  
+  .nav-bar nav a {
+    font-weight: 600;
+    text-decoration: none;
+    color: #0b1537;
+    font-size: 15px;
+  }
+  
+  .nav-bar .actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  
+  /* Bouton outline */
+  .nav-bar .btn-outline {
+    border: 2px solid #f37564;
+    color: #f37564;
+    padding: 8px 18px;
+    border-radius: 24px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+  .nav-bar .btn-outline:hover {
+    background: #f37564;
+    color: #fff;
+  }
+  
+  /* Bouton dégradé */
+  .nav-bar .btn-gradient {
+    background: linear-gradient(90deg,#f37564,#fbbf24);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 24px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+  }
+  .nav-bar .btn-gradient:hover {
+    opacity: 0.9;
+  }
+  

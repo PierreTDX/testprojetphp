@@ -1,0 +1,42 @@
+# === Composer / PHP ===
+/vendor/
+composer.lock
+
+# === Node (si le projet utilise npm ou un front intégré) ===
+/node_modules/
+package-lock.json
+yarn.lock
+
+# === Environnements / secrets ===
+.env
+*.env
+# .env.local
+# .env.*.local
+# à réactiver
+
+# === Logs & fichiers temporaires ===
+/storage/
+*.log
+*.cache
+*.tmp
+
+# === IDE / éditeurs ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# === Système ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Sauvegardes / archives ===
+*.bak
+*.zip
+*.tar
+*.gz
+
+# === Divers ===
+/coverage/
+.phpunit.result.cache
